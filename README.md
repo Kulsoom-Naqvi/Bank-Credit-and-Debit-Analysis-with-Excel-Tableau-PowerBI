@@ -1,6 +1,6 @@
 # 🏦 Bank Debit & Credit Transaction Dashboards
 
-A single banking transaction dataset (**100,000+ records**), analyzed and visualized **three ways** — in **Excel**, **Tableau**, and **Power BI** — Bank transaction data analyzed across Excel, Tableau, and Power BI — tracking credit vs debit trends, branch and bank-wise performance, transaction activity patterns, and high-risk transaction flags to compare workflows across BI tools.
+A single banking transaction dataset, analyzed and visualized **three ways** — in **Excel**, **Tableau**, and **Power BI** — tracking credit vs debit trends, branch and bank-wise performance, transaction activity patterns, and high-risk transaction flags to compare workflows across BI tools.
 
 ## 📊 The Dataset
 
